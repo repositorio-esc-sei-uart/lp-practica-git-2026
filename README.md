@@ -7,4 +7,4 @@ Profesor:
 - Diana Cruz
 
 Estudiantes:
-- 
+- Josefina Lepori
