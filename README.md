@@ -7,6 +7,7 @@ Profesor:
 - Diana Cruz
 
 Estudiantes:
+- Lucas Lopez
 - Josefina Lepori
 - Uriel Leyes
 - Abril Rodríguez
