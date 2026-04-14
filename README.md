@@ -8,3 +8,5 @@ Profesor:
 
 Estudiantes:
 - Josefina Lepori
+- Uriel Leyes
+- Abril Rodríguez
