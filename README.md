@@ -7,4 +7,5 @@ Profesor:
 - Diana Cruz
 
 Estudiantes:
+- Uriel Leyes
 - Abril Rodríguez
