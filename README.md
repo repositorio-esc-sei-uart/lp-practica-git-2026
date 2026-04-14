@@ -8,3 +8,7 @@ Profesor:
 
 Estudiantes:
 - Julián Chali
+- Lucas Lopez
+- Josefina Lepori
+- Uriel Leyes
+- Abril Rodríguez
