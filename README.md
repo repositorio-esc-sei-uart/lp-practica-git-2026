@@ -7,7 +7,6 @@ Profesor:
 - Diana Cruz
 
 Estudiantes:
-- Julián Chali
 - Lucas Lopez
 - Josefina Lepori
 - Uriel Leyes
