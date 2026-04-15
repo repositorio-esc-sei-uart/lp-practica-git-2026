@@ -7,6 +7,7 @@ Profesor:
 - Diana Cruz
 
 Estudiantes:
+- Claudio Monserrat
 - Lucas Lopez
 - Josefina Lepori
 - Uriel Leyes
